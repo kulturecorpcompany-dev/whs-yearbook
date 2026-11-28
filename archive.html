@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Archive | Windermere High School Class of 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating Pill Navigation -->
+  <header class="navbar-wrapper">
+    <nav class="navbar">
+      <a href="index.html#top" class="brand">
+        <span class="crest-badge">W</span>
+        <div>
+          <strong>WINDERMERE HIGH</strong>
+          <small>CLASS OF 2026 // ARCHIVE</small>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html#our-class">Our Class</a></li>
+        <li><a href="index.html#leadership">Leadership</a></li>
+        <li><a href="index.html#seniors">82 Learners</a></li>
+        <li><a href="archive.html" class="active-link">Archive</a></li>
+        <li><a href="index.html#achievements">Achievements</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="index.html" class="btn-outline">← Back to Yearbook</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Archive Hero -->
+  <section class="hero archive-hero">
+    <div class="hero-content">
+      <p class="eyebrow">WINDERMERE HIGH SCHOOL • CLASS OF 2026</p>
+      <div class="hero-title-wrap">
+        <span class="crown-svg" aria-hidden="true">👑</span>
+        <h1>Media <span>Archive</span></h1>
+      </div>
+      <p class="tagline">STREAM & DOWNLOAD PHOTOS, REELS & MEMORIES • 82 LEARNERS</p>
+      <div class="vive-signature">Vive le classe!</div>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- Filter & Search Controls -->
+    <section class="section-block archive-toolbar-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow-dark">VAULT // 2026 HIGHLIGHTS</span>
+          <h2>Photos & Videos Vault</h2>
+        </div>
+        <div class="glass-search-bar">
+  <span class="search-icon" aria-hidden="true">⌕</span>
+  <input
+    type="search"
+    id="searchInput"
+    placeholder="Search learner..."
+    aria-label="Search learners"
+  />
+  <button type="button" class="clear-search-btn" id="clearSearchBtn" aria-label="Clear search">✕</button>
+        </div>
+
+          <div class="filter-pills" id="archiveFilters">
+            <button class="pill active" data-type="all">All Media</button>
+            <button class="pill" data-type="photo">Photos</button>
+            <button class="pill" data-type="video">Videos</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Event / Tag Sub-filters -->
+      <div class="event-filter-row" id="eventFilters">
+        <button class="tag-btn active" data-event="all">All Events</button>
+        <button class="tag-btn" data-event="Sports Day">Sports Day</button>
+        <button class="tag-btn" data-event="Valedictory">Valedictory</button>
+        <button class="tag-btn" data-event="Class Life">Class Life</button>
+      </div>
+
+      <!-- Archive Grid -->
+      <div class="archive-grid" id="archiveGrid"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>WINDERMERE HIGH SCHOOL</h3>
+        <p>The Final Chapter • The Beginning of More • Class of 2026</p>
+        <p class="contact-line">120 School Avenue, Windermere • +27 (0) 21 555 1926 • info@windermerehigh.edu.za</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#seniors">82 Learners</a>
+        <a href="archive.html">Online Archive</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Media Player / Lightbox Modal -->
+  <div class="modal-backdrop" id="mediaModal" aria-hidden="true">
+    <div class="modal-card media-modal-card">
+      <button class="modal-close" id="closeMediaModal" aria-label="Close player">✕</button>
+      <div id="mediaStage" class="media-stage"></div>
+      <div class="modal-body">
+        <span class="badge-gold" id="mediaBadge"></span>
+        <h3 id="mediaTitle"></h3>
+        <p id="mediaMeta"></p>
+        <div class="media-modal-actions">
+          <a id="modalDownloadBtn" href="#" download class="btn-gold">Download File ↓</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="archive.js"></script>
+</body>
+</html>
