@@ -514,7 +514,7 @@ const learners = [,
     subject: "Grade 12",
     plans: "Class of 2026",
     superlative: "Windermere Class of 2026",
-    photo: "https://i.postimg.cc/Nj1s69vS/image.png"
+    photo: "https://i.postimg.cc/YC5b0GYk/image.png"
   },
   {
     id: 47,
@@ -670,7 +670,7 @@ const learners = [,
     subject: "Grade 12",
     plans: "Class of 2026",
     superlative: "Windermere Class of 2026",
-    photo: "https://i.postimg.cc/85Vy3f8K/image.png"
+    photo: "https://i.postimg.cc/kgMPXHNM/image.png"
   },
   {
     id: 60,
@@ -718,7 +718,7 @@ const learners = [,
     subject: "Grade 12",
     plans: "Class of 2026",
     superlative: "Windermere Class of 2026",
-    photo: "assets/learners/siphokazi-ntetana.jpg"
+    photo: "https://i.postimg.cc/8PzBwBNw/image.png"
   },
   {
     id: 64,
@@ -766,7 +766,7 @@ const learners = [,
     subject: "Grade 12",
     plans: "Class of 2026",
     superlative: "Windermere Class of 2026",
-    photo: "https://i.postimg.cc/FHzGMcDT/image.png"
+    photo: "https://i.postimg.cc/VNMrs5Ws/image.png"
   },
   {
     id: 68,
@@ -826,7 +826,7 @@ const learners = [,
     subject: "Grade 12",
     plans: "Class of 2026",
     superlative: "Windermere Class of 2026",
-    photo: "assets/learners/sibahle-rotile.jpg"
+    photo: "https://i.postimg.cc/SKmkBssH/image.png"
   },
   {
     id: 73,
@@ -934,7 +934,7 @@ const learners = [,
     subject: "Grade 12",
     plans: "Class of 2026",
     superlative: "Windermere Class of 2026",
-    photo: "https://i.postimg.cc/Pqhbtw4s/image.png"
+    photo: "https://i.postimg.cc/SNVBnrNv/image.png"
   },
   {
     id: 82,
@@ -1271,8 +1271,8 @@ const grade12Teachers = [
     name: "Miss Williams",
     subject: "Life ",
     role: "Secretary",
-    photo: "https://i.postimg.cc/ZnPPgC2V/image.png",
-    quote: "Just because we can't find a solution, it doesn't mean there isn't one. ~Andrew Wiles"
+    photo: "https://i.postimg.cc/bwDtZm9q/image.png",
+    quote: "Your journey starts now! A new chapter filled with opportunities, challenges and exciting possibilities awaits you.Believe in yourself, work hard, stay focused and never stop chasing your dreams.Remember, this is not the end but the beginning of something great. Let God guide your steps and trust Him with your future.Go out there and make your dreams a reality. The future is yours!Wishing you all the best!. ~Miss Williams"
   },
   {
     name: "Miss Van de Berg",
